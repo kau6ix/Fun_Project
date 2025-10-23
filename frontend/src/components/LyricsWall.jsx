@@ -10,11 +10,24 @@ const LyricsWall = () => {
   const lyrics = [
     { text: 'You are the best thing that\'s ever been mine.', artist: 'Taylor Swift' },
     { text: 'Tumi robe nirobe, hridoy amaar…', artist: 'Rabindra Sangeet' },
-    { text: 'Cause all of me loves all of you.', artist: 'John Legend' },
+    { text: 'Cause all of me loves all of you.', artist: 'John Legend - All of Me' },
     { text: 'I just called to say I love you.', artist: 'Stevie Wonder' },
-    { text: 'I\'ll be your man, you\'ll be my girl — it\'s your birthday world.', artist: 'Birthday Vibe' },
     { text: 'I like me better when I\'m with you.', artist: 'Lauv' },
-    { text: 'Nothing\'s gonna change my love for you.', artist: 'G.M. McKay' },
+    { text: 'Nothing\'s gonna change my love for you.', artist: 'George Benson' },
+    { text: 'I\'m so in love with you, and I hope you know…', artist: 'Frank Ocean - Thinkin Bout You' },
+    { text: 'You\'re still the one I run to, the one that I belong to.', artist: 'Shania Twain' },
+    { text: 'I could hold you for a million years, to make you feel my love.', artist: 'Adele - Make You Feel My Love' },
+    { text: 'When you smile, the whole world stops and stares for a while.', artist: 'Bruno Mars - Just The Way You Are' },
+    { text: 'I found a love, for me. Darling, just dive right in.', artist: 'Ed Sheeran - Perfect' },
+    { text: 'You\'re beautiful, it\'s true.', artist: 'James Blunt - You\'re Beautiful' },
+    { text: 'I will always love you.', artist: 'Whitney Houston' },
+    { text: 'At last, my love has come along.', artist: 'Etta James - At Last' },
+    { text: 'Wise men say, only fools rush in…', artist: 'Elvis Presley - Can\'t Help Falling in Love' },
+    { text: 'You are my sunshine, my only sunshine.', artist: 'Classic Love Song' },
+    { text: 'The way you look tonight takes my breath away.', artist: 'Frank Sinatra - The Way You Look Tonight' },
+    { text: 'I wanna dance with somebody, with somebody who loves me.', artist: 'Whitney Houston' },
+    { text: 'Endless love, my love for you.', artist: 'Diana Ross & Lionel Richie' },
+    { text: 'I can\'t help falling in love with you.', artist: 'Elvis Presley' },
   ];
 
   const currentLyric = lyrics[currentIndex];
